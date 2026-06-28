@@ -1,0 +1,13 @@
+{
+  "name": "RosterMember",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Full name of the member"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

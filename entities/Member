@@ -1,0 +1,30 @@
+{
+  "name": "Member",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Full name of the member"
+    },
+    "title": {
+      "type": "string",
+      "description": "Role or scientific interest (e.g., 'Native Grasses Lead')"
+    },
+    "bio": {
+      "type": "string",
+      "description": "Short biography / description"
+    },
+    "photo_url": {
+      "type": "string",
+      "description": "URL of the member's portrait photo"
+    },
+    "order": {
+      "type": "number",
+      "description": "Display order (lower numbers first)",
+      "default": 100
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

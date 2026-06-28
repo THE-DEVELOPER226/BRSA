@@ -1,0 +1,25 @@
+{
+  "name": "AccomplishmentStat",
+  "type": "object",
+  "properties": {
+    "key": {
+      "type": "string",
+      "description": "Unique identifier for this stat, e.g. 'members', 'social_views', 'events'"
+    },
+    "value": {
+      "type": "string",
+      "description": "The displayed value, e.g. '50+'"
+    },
+    "label": {
+      "type": "string",
+      "description": "Short label, e.g. 'Student Members'"
+    },
+    "sub": {
+      "type": "string",
+      "description": "Subtitle text below the label"
+    }
+  },
+  "required": [
+    "key"
+  ]
+}

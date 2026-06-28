@@ -1,0 +1,33 @@
+{
+  "name": "Accomplishment",
+  "type": "object",
+  "properties": {
+    "section_key": {
+      "type": "string",
+      "description": "Unique key for the section, e.g. 'wetland_walkabout'"
+    },
+    "title": {
+      "type": "string",
+      "description": "Section title"
+    },
+    "body": {
+      "type": "string",
+      "description": "Paragraph text describing the accomplishment"
+    },
+    "photo_1_url": {
+      "type": "string",
+      "description": "URL for first photo"
+    },
+    "photo_2_url": {
+      "type": "string",
+      "description": "URL for second photo"
+    },
+    "photo_3_url": {
+      "type": "string",
+      "description": "URL for third photo"
+    }
+  },
+  "required": [
+    "section_key"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "PageContent",
+  "type": "object",
+  "properties": {
+    "page": {
+      "type": "string",
+      "description": "Page identifier, e.g. 'our_mission', 'home', 'seed_kits', 'how_to_help', 'who_we_are'"
+    },
+    "key": {
+      "type": "string",
+      "description": "Unique content key within the page, e.g. 'hero_title', 'intro_body'"
+    },
+    "value": {
+      "type": "string",
+      "description": "The text content"
+    }
+  },
+  "required": [
+    "page",
+    "key",
+    "value"
+  ]
+}
